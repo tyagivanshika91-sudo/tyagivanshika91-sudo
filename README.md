@@ -47,13 +47,18 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 
 ---
 
+
+---
+
 ## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
-
-</div>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
+</p>
 
 ---
 
