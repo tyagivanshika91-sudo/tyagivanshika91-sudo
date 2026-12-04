@@ -7,21 +7,19 @@
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=tyagivanshika91-sudo&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=tyagivanshika91-sudo\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \<img src="[https://img.shields.io/github/followers/tyagivanshika91-sudo?style=for-the-badge&color=blue&label=Followers](https://img.shields.io/github/followers/tyagivanshika91-sudo?style=for-the-badge\&color=blue\&label=Followers)" alt="Followers" />
-&#x20; \<img src="[https://img.shields.io/github/stars/tyagivanshika91-sudo?style=for-the-badge&color=yellow&label=Total%20Stars](https://img.shields.io/github/stars/tyagivanshika91-sudo?style=for-the-badge\&color=yellow\&label=Total%20Stars)" alt="Stars" />
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=tyagivanshika91-sudo&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=tyagivanshika91-sudo\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />
 \</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 BCA student with an interest in Data Analytics.
-- 📊 Exploring **Business, Financial & Product Analytics**.
+- 🎓 BCA student interested in Data Analytics.
+- 📊 Exploring Business, Financial & Product Analytics.
 - 🐍 Working with Python, SQL, Excel and data visualization tools.
 - 🤖 Interested in Machine Learning and AI-powered analytics.
 - 🔍 I enjoy transforming raw data into meaningful insights.
-- 🚀 Currently building **FraudLens – AI-Powered Financial Fraud Detection Platform**.
+- 🚀 Currently building FraudLens – AI-Powered Financial Fraud Detection Platform.
 - 🌱 Always learning, experimenting and building projects.
 
 ---
@@ -52,7 +50,7 @@ An interactive financial fraud screening and investigation platform combining ma
 
 **Tech:** Python · Streamlit · Pandas · Scikit-learn · Plotly · NetworkX · SQLite
 
-
+[View Project](https://github.com/tyagivanshika91-sudo/FraudLens)
 
 ### 2. Sales Performance Analysis
 
@@ -60,7 +58,7 @@ A data analytics project focused on exploring sales performance, identifying tre
 
 **Tech:** Excel · Power BI · Python
 
-
+[View Project](https://github.com/tyagivanshika91-sudo/Sales-Performance-Analysis)
 
 ### 3. Website Traffic Analysis
 
@@ -68,22 +66,19 @@ An exploratory data analysis project focused on website traffic patterns, perfor
 
 **Tech:** Python · Pandas · NumPy · Matplotlib
 
-
+[View Project](https://github.com/tyagivanshika91-sudo/Website-Traffic-Analysis)
 
 ### 4. Data Analytics Internship Projects
 
 Hands-on analytics tasks and practical learning through internship projects.
 
-
+[View Project](https://github.com/tyagivanshika91-sudo/Alfido-Tech-Data-Analytics-Internship)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=tyagivanshika91-sudo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=tyagivanshika91-sudo\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tyagivanshika91-sudo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=tyagivanshika91-sudo\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
-\</p>
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=tyagivanshika91-sudo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=tyagivanshika91-sudo\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tyagivanshika91-sudo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=tyagivanshika91-sudo\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" /> \</p>
 
 ---
 
@@ -97,34 +92,36 @@ Hands-on analytics tasks and practical learning through internship projects.
 
 ## 📈 Contribution Activity Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" />
-\</p>
-
----
-
-## 🐍 Watch My Contributions Get Eaten!
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/tyagivanshika91-sudo/tyagivanshika91-sudo/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/tyagivanshika91-sudo/tyagivanshika91-sudo/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo\&bg_color=1a1b27\&color=70a5fd\&line=bf91f3\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub Contribution Activity Graph" /> \</p>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=tyagivanshika91-sudo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=tyagivanshika91-sudo\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" alt="GitHub Trophies" />
-\</p>
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=tyagivanshika91-sudo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=tyagivanshika91-sudo\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" alt="GitHub Trophies" /> \</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/vanshika-tyagi-124a52318/](https://www.linkedin.com/in/vanshika-tyagi-124a52318/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://www.kaggle.com/vanshikatyagi136](https://www.kaggle.com/vanshikatyagi136)">     \<img src="[https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />   \</a>   \<a href="mailto\:vanshikatyagi91\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/vanshika-tyagi-124a52318/](https://www.linkedin.com/in/vanshika-tyagi-124a52318/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.kaggle.com/vanshikatyagi136](https://www.kaggle.com/vanshikatyagi136)">
+&#x20;   \<img src="[https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:vanshikatyagi91\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<p align="center">   \<b>✨ Turning curiosity into skills, and skills into solutions.\</b> \</p>
+\<p align="center">
+&#x20; \<b>✨ Turning curiosity into skills, and skills into solutions.\</b>
+\</p>
 
-\<p align="center">   ⭐ If you find my projects interesting, consider giving them a star! \</p>
+\<p align="center">
+&#x20; ⭐ If you find my projects interesting, consider giving them a star!
+\</p>
