@@ -50,17 +50,21 @@ I'm an aspiring Data Analyst interested in transforming raw data into meaningful
 
 ---
 
+
+---
+
 ## 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=tyagivanshika91-sudo&theme=tokyo-night&hide_border=true&area=true"
+    src="https://ghchart.rshah.org/409ba5/tyagivanshika91-sudo"
+    alt="Vanshika's GitHub Contribution Graph"
     width="100%"
-    alt="GitHub Contribution Activity Graph"
   />
 </p>
 
 ---
+
 
 ## 🚀 Featured Projects
 
